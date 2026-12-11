@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="rw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Ecobag Family</title>
+<meta name="description" content="Ibikapu byo guhahiramo bikozwe mu dupaki tw’amata, uduseke n’ubukorikori. Handmade bags from milk cartons, baskets and crafts.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="panel home">
+  <div class="home-slide" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="#top" id="top" data-shop="name">Ecobag Family</a>
+      <div class="lang" role="group" aria-label="Ururimi / Language">
+        <button type="button" id="lang-rw" data-lang="rw" aria-pressed="true">Kinyarwanda</button>
+        <button type="button" id="lang-en" data-lang="en" aria-pressed="false">English</button>
+      </div>
+    </div>
+    <div class="hero">
+      <div class="hero-text">
+        <h1 data-t="h1">Udupaki tw’amata tuvamo ibikapu byo guhahiramo</h1>
+        <p data-t="intro"></p>
+        <div class="actions">
+          <a class="btn btn-light" href="#products" data-t="see"></a>
+          <a class="btn btn-line" href="#order" data-t="orderNow"></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section" id="products">
+    <div class="wrap">
+      <h2 data-t="products"></h2>
+      <div class="shelf" id="shelf"></div>
+    </div>
+  </section>
+
+  <section class="section made" id="made">
+    <div class="wrap">
+      <div class="label">
+        <h3 data-t="inside"></h3>
+        <dl>
+          <div><dt data-t="paper"></dt><dd data-t="p75"></dd></div>
+          <div><dt data-t="poly"></dt><dd data-t="p20"></dd></div>
+          <div><dt data-t="alu"></dt><dd data-t="p5"></dd></div>
+        </dl>
+        <p data-t="insideNote"></p>
+      </div>
+      <div>
+        <h2 data-t="how"></h2>
+        <ol class="steps">
+          <li><h3 data-t="s1"></h3><p data-t="s1p"></p></li>
+          <li><h3 data-t="s2"></h3><p data-t="s2p"></p></li>
+          <li><h3 data-t="s3"></h3><p data-t="s3p"></p></li>
+          <li><h3 data-t="s4"></h3><p data-t="s4p"></p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="photos">
+    <div class="wrap">
+      <h2 data-t="gallery"></h2>
+      <div class="gallery" id="gallery"></div>
+    </div>
+  </section>
+
+  <section class="section band" id="team">
+    <div class="wrap person">
+      <img id="manager-pic" width="720" height="874" alt="" data-alt="managerAlt">
+      <div class="person-text">
+        <h2 data-t="team"></h2>
+        <div>
+          <h3 id="manager-name"></h3>
+          <p class="role" id="manager-role"></p>
+        </div>
+        <p class="quiet" data-t="teamText"></p>
+        <a class="btn btn-wa" id="manager-wa" target="_blank" rel="noopener" data-t="teamBtn" hidden></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="order">
+    <div class="wrap">
+      <h2 data-t="order"></h2>
+      <div class="order">
+        <form class="fields" id="order-form">
+          <p class="quiet" data-t="orderHelp"></p>
+          <label><span data-t="yourName"></span><input id="f-name" autocomplete="name" maxlength="60"></label>
+          <label><span data-t="yourPlace"></span><input id="f-place" autocomplete="off" maxlength="80"></label>
+        </form>
+        <div class="slip">
+          <h3 data-t="message"></h3>
+          <pre id="preview" aria-live="polite"></pre>
+          <p class="note" id="order-note" hidden></p>
+          <a class="btn btn-wa" id="send" target="_blank" rel="noopener" data-t="send" hidden></a>
+          <button class="btn btn-line" id="copy" type="button" data-t="copy" hidden></button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="contacts">
+      <div><h3 data-shop="name">Ecobag Family</h3><p id="foot-place"></p></div>
+      <div id="foot-phones"><h3 data-t="phones"></h3></div>
+      <div id="foot-emails"><h3 data-t="emails"></h3></div>
+    </div>
+    <p data-t="mark"></p>
+  </div>
+</footer>
+
+<script src="shop.js"></script>
+<script src="words.js"></script>
+<script src="drawings.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
