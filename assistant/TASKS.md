@@ -19,8 +19,8 @@ The assistant moves tasks between the sections below and adds a short note.
   - Grocery bag (Igikapu cyo guhahiramo): 3000
   - Silver bag with kitenge edges: 5000
   - Bag with kitenge handles: 4000
-  - Basket with lid (Agaseke gapfundikirwa): 
-  - Decorative basket (Icyibo cyo gutaka): 
+  - Basket with lid (Agaseke gapfundikirwa): 6000
+  - Decorative basket (Icyibo cyo gutaka): 3500
   - Another craft (Ubundi bukorikori): 
 
 ## In progress
