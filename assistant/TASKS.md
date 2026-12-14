@@ -16,9 +16,9 @@ The assistant moves tasks between the sections below and adds a short note.
 - [ ] Check that all Kinyarwanda and English texts in `words.js` have both languages filled in
 - [ ] Add a price to each bag and craft on the website (in `shop.js`). Use ONLY the prices the owner writes below; never guess a price. Any item still blank: leave it as "Ask the price" and list it under "Needs you".
   Prices in RWF (owner, fill these in):
-  - Grocery bag (Igikapu cyo guhahiramo): 
-  - Silver bag with kitenge edges: 
-  - Bag with kitenge handles: 
+  - Grocery bag (Igikapu cyo guhahiramo): 3000
+  - Silver bag with kitenge edges: 5000
+  - Bag with kitenge handles: 4000
   - Basket with lid (Agaseke gapfundikirwa): 
   - Decorative basket (Icyibo cyo gutaka): 
   - Another craft (Ubundi bukorikori): 
