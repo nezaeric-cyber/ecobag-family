@@ -22,6 +22,7 @@ The assistant moves tasks between the sections below and adds a short note.
   - Basket with lid (Agaseke gapfundikirwa): 6000
   - Decorative basket (Icyibo cyo gutaka): 3500
   - Another craft (Ubundi bukorikori): no price, keep "Ask the price" (owner's choice)
+- [ ] Add photos for the baskets on the website. The owner uploads the photos to the `photos/` folder on this branch, named `basket-lid.jpg` (Basket with lid / Agaseke gapfundikirwa) and `basket-decorative.jpg` (Decorative basket / Icyibo cyo gutaka). Then set them as `photo:` for the "basket" and "tray" items in `shop.js`, resize and compress them like the other product photos, and check the page on phone and desktop. Never use stock or made-up pictures. If a photo is not there yet, list it under "Needs you".
 
 ## In progress
 
