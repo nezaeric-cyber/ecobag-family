@@ -21,7 +21,7 @@ The assistant moves tasks between the sections below and adds a short note.
   - Bag with kitenge handles: 4000
   - Basket with lid (Agaseke gapfundikirwa): 6000
   - Decorative basket (Icyibo cyo gutaka): 3500
-  - Another craft (Ubundi bukorikori): 
+  - Another craft (Ubundi bukorikori): no price, keep "Ask the price" (owner's choice)
 
 ## In progress
 
